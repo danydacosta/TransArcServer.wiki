@@ -40,6 +40,6 @@ La récupération des horaire ce fait grâce à l'api "Directions" de Google. La
 
 Le problème majeur est que Google ne nous retourne que le prochain départ à cette arrêt, n'importe qu'elle ligne qu'il soit. Notre arrêt Marin-Gare accueil deux lignes, 101 et 107, et il n'est pas possible de préciser la ligne désirée.
 
-Nous utiliserons, pour palier à ce problème, le paramètre `A CHERCHER` pour renseigner l'heure de départ. Pour choisir donc le prochain prochain départ, nous affecterons à ce paramètre l'heure de départ du départ précédent. On peut, de cette manière, "boucler" en vérifiant à chaque itération la valeur du paramètre `short_name` de `line`. Si la ligne correspond à la ligne sélectionnée par l'utilisateur, nous enregistrerons le paramètre `text` de `departure_time` comme étant l'heure du prochain départ.
+Nous utiliserons, pour palier à ce problème, le paramètre `departure_time` pour renseigner l'heure de départ. Pour choisir donc le prochain prochain départ, nous affecterons à ce paramètre l'heure de départ du départ précédent. On peut, de cette manière, "boucler" en vérifiant à chaque itération la valeur du paramètre `short_name` de `line`. Si la ligne correspond à la ligne sélectionnée par l'utilisateur, nous enregistrerons le paramètre `text` de `departure_time` comme étant l'heure du prochain départ.
 
  
